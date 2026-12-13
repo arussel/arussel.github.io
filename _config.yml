@@ -3,8 +3,7 @@ title: Alexandre Russel
 description: >-
   Software engineer exploring blockchain, Solana, and decentralized systems.
   Writing about building real projects and lessons learned.
-author:
-  name: Alexandre Russel
+author: Alexandre Russel
 
 # URL settings
 url: "https://arussel.github.io"
@@ -17,12 +16,9 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
-# Minima theme settings
-minima:
-  skin: auto
-  social_links:
-    - { platform: github, user_url: "https://github.com/arussel" }
-    - { platform: linkedin, user_url: "https://linkedin.com/in/alexandrerussel" }
+# Minima theme settings (GitHub Pages builds with minima 2.5, which reads these keys)
+github_username: arussel
+linkedin_username: alexandrerussel
 
 # SEO settings
 twitter:
