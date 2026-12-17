@@ -20,6 +20,15 @@ plugins:
 github_username: arussel
 linkedin_username: alexandrerussel
 
+# Comments (giscus, backed by GitHub Discussions on this repo).
+# The comment box only appears once category_id is set; get it from https://giscus.app
+# Turn comments off for one post with `comments: false` in its front matter.
+giscus:
+  repo: arussel/arussel.github.io
+  repo_id: MDEwOlJlcG9zaXRvcnkyMTE2MzU5MzU=
+  category: Announcements
+  category_id: ""
+
 # SEO settings
 twitter:
   username: arussel
