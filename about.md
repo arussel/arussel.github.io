@@ -4,32 +4,12 @@ title: About
 permalink: /about/
 ---
 
-I'm Alexandre Russel, a software engineer transitioning into the blockchain space.
+I'm Alexandre Russel, a backend developer. I've been doing this for about 25 years, mostly in Scala, Java and Rust, and a good part of it in payments. I was Head of Backend Engineering at Smartpay, a buy-now-pay-later company in Japan. These days I work as a contractor.
 
-## Background
+Lately I've been moving to AI-first development, where coding agents write much of the code. I'm trying to work out what that changes: how to get an agent to follow a team's rules, how to check what it produces, and where it still goes wrong.
 
-I've spent years building backend systems, payment infrastructure, and scalable applications. Now I'm applying that experience to decentralized systems — starting with Solana.
+That's what I write about here. I try things on small projects and publish what happened, including the parts that didn't work. When there's code or data behind a post, I link to it so you can check it yourself. A recent example is [an experiment on giving a coding agent API rules](/blog/enforcing-guidelines-with-coding-agents/).
 
-## Why Blockchain?
+The older posts are about Solana, from when I was building [Open Lotto](https://github.com/arussel/open-lotto), an on-chain lottery in Rust.
 
-The technical challenges are genuinely interesting: consensus mechanisms, cryptographic guarantees, economic incentive design. But more than that, I believe programmable money and trustless systems will reshape how we build software.
-
-## What I'm Building
-
-I learn by building. Recent projects:
-
-- **[Open Lotto](https://github.com/arussel/open-lotto)** — A decentralized lottery on Solana with verifiable randomness via Switchboard oracles. Rust/Anchor program with a keeper CLI.
-
-## What I'm Looking For
-
-I'm seeking roles where I can contribute to blockchain infrastructure, DeFi protocols, or developer tooling. I'm particularly interested in:
-
-- Solana ecosystem projects
-- Protocol development
-- Smart contract security
-- Infrastructure and tooling
-
-## Get in Touch
-
-- GitHub: [github.com/arussel](https://github.com/arussel)
-- LinkedIn: [linkedin.com/in/alexandrerussel](https://linkedin.com/in/alexandrerussel)
+If you think I got something wrong, please tell me. Posts have a comment box, and you can also find me on [GitHub](https://github.com/arussel) and [LinkedIn](https://linkedin.com/in/alexandrerussel).
